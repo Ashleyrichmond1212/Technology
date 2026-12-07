@@ -24,3 +24,4 @@ f. Hudu Goodness Mary:  Design 10 article pages<br>
 HTML, CSS, FIGMA <br>
 <b>9. Link to the Figma design:  https://www.figma.com/design/8C85ysLJdyy841fZ3prKbc/Technology-New-Website?node-id=47-117&t=LDIS8VzrnmS4QwvI-1 <br>
 <b>10. Instructions for running or viewing the website</b><br>
+To view the website, you can tap on the link and it automatically takes you to the website. The wibsite is responsive, in a way that when u click on any button it takes you where exactly you want to go to.
