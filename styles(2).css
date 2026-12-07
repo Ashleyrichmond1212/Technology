@@ -63,8 +63,12 @@ nav a{
 .contents{
     display: flex;
     padding: 20px;
+    justify-content: space-between;
 }
 
+.table{
+    padding: 20px;
+}
 
 .section-grid{
     display: grid;
@@ -103,5 +107,26 @@ border-radius: 15px;
 
 .female{
     display: flex;
-    justify-content:space-between;
+    justify-content: space-between;
+    padding: 10px 50px;
 }
+
+.baby{
+    padding: 20px;
+   
+}
+
+.laptop{
+    padding: 20px;
+    line-height: 1.3;
+}
+
+.chem{
+    padding: 20px;
+}
+
+.react-sect{
+    padding: 20px;
+}
+      
+        
