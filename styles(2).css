@@ -89,5 +89,19 @@ height: 200px;
 border-radius: 15px;
 }
 .conclude{
-    display: flex;justify-content: space-between;
+    display: flex;
+    justify-content: space-between;
+}
+.head{
+    display: flex;
+   justify-content:space-between;
+}
+#boy{
+    background-color: #0066E3;
+    color: #FFF;
+}
+
+.female{
+    display: flex;
+    justify-content:space-between;
 }
