@@ -70,3 +70,24 @@ nav a{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
 }
+
+.my-brain{
+    width: 400px;
+height: 200px;
+border-radius: 15px;
+}
+
+.my-system{
+    width: 400px;
+height: 200px;
+border-radius: 15px;
+}
+
+.my-phone{
+    width: 400px;
+height: 200px;
+border-radius: 15px;
+}
+.conclude{
+    display: flex;justify-content: space-between;
+}
