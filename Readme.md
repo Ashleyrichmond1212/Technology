@@ -12,12 +12,12 @@ d. Hassana Abdullahi<br>
 e. Barakat Opeyemi Abdulhakeem<br>
 f. Hassan Magaji <br>
 <b>7. Individual responsibilities and contributions:<b><br>
-a. Hassana Abdullahi:<b>Home page</b>  and <b> contact us page</b>
-b. Idris Sadiya Gwaisam :<b> uploaded pictures on figma </b> and <b>design 10 articles pages</b>
-c. Fatima Adeola Bukoye : <b> full article page</b> and <b> the section on the figma home page</b>
-d. Hassan Magaji : <b> news button </b> and <b>the footer</b> 
-e. Barakat Opeyemi Abdulhakeem : <b> design the home page </b> and <b> article page on figma</b>
-f. Hudu Goodness Mary: <b> Design 10 article pages</b>
+a. Hassana Abdullahi:Home page and  contact us page <br>
+b. Idris Sadiya Gwaisam : uploaded pictures on figma and design 10 articles pages<br>
+c. Fatima Adeola Bukoye : full article page and the section on the figma home page<br>
+d. Hassan Magaji : news button and the footer<br>
+e. Barakat Opeyemi Abdulhakeem : design the home page and article page on figma<br>
+f. Hudu Goodness Mary:  Design 10 article pages<br>
 
 
 <b>8. Technologies used</b><br>
