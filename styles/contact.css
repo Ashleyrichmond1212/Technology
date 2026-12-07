@@ -1,0 +1,31 @@
+.contact-intro {
+  background: var(--blue-50);
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 20px;
+  padding-block: clamp(32px, 6vw, 72px);
+}
+
+.contact-card {
+  padding: clamp(20px, 4vw, 32px);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+}
+
+.contact-card h2 {
+  font-size: 1.25rem;
+}
+
+.contact-card p {
+  margin-top: 12px;
+  color: var(--text-muted);
+}
+
+.contact-card .contact-email {
+  color: var(--blue-700);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,119 @@
+.about-intro {
+  background: var(--blue-50);
+}
+
+.about-intro h1,
+.about-mission h2,
+.about-team h2 {
+  font-family: "Kumbh Sans", "Inter", sans-serif;
+  line-height: 1.15;
+}
+
+.about-intro .headlines-header h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.about-mission h2,
+.about-team h2 {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.about-mission,
+.about-team {
+  padding: clamp(36px, 6vw, 72px) 0;
+}
+
+.about-mission-content {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: clamp(24px, 5vw, 56px);
+}
+
+.about-mission-content img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-mission p,
+.about-team p {
+  margin-top: 12px;
+  color: var(--text-muted);
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.about-secondary {
+  border: 1px solid var(--border-light);
+  color: var(--blue-700);
+}
+
+.about-secondary:hover {
+  background: var(--blue-50);
+}
+
+.about-team {
+  background: #f8fafc;
+  border-top: 1px solid var(--border-light);
+}
+
+.about-team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+  list-style: none;
+}
+
+.about-team-card {
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+}
+
+.about-team-card h3 {
+  font-size: 1rem;
+}
+
+.about-team-card p {
+  margin-top: 4px;
+  font-size: 0.875rem;
+}
+
+.about-avatar {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background: var(--blue-50);
+  color: var(--blue-700);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .about-mission-content {
+    grid-template-columns: 1fr;
+  }
+
+  .about-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .about-team-grid {
+    grid-template-columns: 1fr;
+  }
+}

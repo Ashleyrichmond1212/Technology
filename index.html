@@ -5,6 +5,8 @@
     <meta name="viewhhport" content="width=device-width, initial-scale=1.0" />
     <title>FutureTech</title>
     <link rel="stylesheet" href="./styles/home.css" />
+    <link rel="stylesheet" href="./styles/css2.css" />
+    <script src="./navigation.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -14,24 +16,24 @@
   </head>
   <body>
     <header>
-      <nav>
+      <nav aria-label="Primary navigation" data-page-nav>
         <div class="logo">
-         <img src="./images/logo.png" alt="logo">
+          <img src="./images/logo.png" alt="logo" />
           <h2>FutureTech</h2>
         </div>
         <div class="links">
           <a href="./index.html">Home</a>
-          <a class="active" href="./news.html">News</a>
-          <a href="#">About us</a>
+          <a href="./news.html">News</a>
+          <a href="./About_us.html">About us</a>
           <a href="./articles.html">Articles</a>
         </div>
-       <div class="contact">
-         <a href="#">Contact Us</a>
-       </div>
+        <div class="contact">
+          <a href="./contact-us.html">Contact Us</a>
+        </div>
       </nav>
     </header>
     <main>
-      <section>
+      <section class="headlines">
         <h1>Today's Headlines: Stay Informed</h1>
         <p>
           Explore the latest news from around the world. We bring you
@@ -39,11 +41,12 @@
           stories. Discover the world through our news coverage.
         </p>
       </section>
-      <section>
-        <img src="" alt="" />
-        <div>
+      <section class="cyber-sect">
+        <img src="./images/cyber.png" alt="computer" />
+        <div class="text">
           <h3>
-            Cyberattacks Share Asdia’s Tech Industry as Major Companies Face Di
+            Cyberattacks Share Asia’s Tech Industry as Major Companies
+            <br />Face Disruptions
           </h3>
           <p>
             World leaders gathered at the Global Climate Summit to discuss
@@ -56,12 +59,12 @@
               <h4>Environment</h4>
             </div>
             <div>
-              <span>Category</span>
-              <h4>Environment</h4>
+              <span>Publication Date</span>
+              <h4>December 7, 2026</h4>
             </div>
             <div>
-              <span>Category</span>
-              <h4>Environment</h4>
+              <span>Author</span>
+              <h4>Future Tech</h4>
             </div>
           </div>
         <div class="reaction">
@@ -96,85 +99,6 @@
             Read More
         </button>
         </div>
-        <div>
-
-        </div>
-         <section class="hero">
-    <div class="container hero__inner">
-      <div>
-        <span class="badge">Featured Video</span>
-        <h1 class="hero__title">Visual Insights for the Modern Viewer</h1>
-      </div>
-      <a href="#" class="btn btn--outline">View All
-        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg>
-      </a>
-    </div>
-  </section>
-
-  <!-- Video grid -->
-  <main class="container">
-    <section class="grid">
-
-      <article class="card">
-        <a href="#" class="card__media" aria-label="Play video">
-          <img src="images/wearable.jpg" alt="">
-          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-        </a>
-        <h2 class="card__title">Meta Introduces a New AI-Powered Wearable Gadget</h2>
-        <p class="card__text">Meta's Muse Charm, reported at $299, is designed around AI-agent interactions. The product points towards a future where people may use dedicated AI devices alongside or instead of some smartphone functions.</p>
-        <a href="#" class="btn btn--primary">Watch Video</a>
-      </article>
-
-      <article class="card">
-        <a href="#" class="card__media" aria-label="Play video">
-          <img src="images/quantum.jpg" alt="">
-          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-          <span class="duration">2:35 min</span>
-        </a>
-        <h2 class="card__title">Quantum Computing Research</h2>
-        <p class="card__text">New developments in quantum computing include research into entangled photon generation and the integration of quantum computers with advanced AI computing infras...</p>
-        <a href="#" class="btn btn--primary">Watch Video</a>
-      </article>
-
-      <article class="card">
-        <a href="#" class="card__media" aria-label="Play video">
-          <img src="images/ai-chip.jpg" alt="">
-          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-        </a>
-        <h2 class="card__title">Amazon Develops New AI-Powered Office Applications</h2>
-        <p class="card__text">Amazon Web Services is developing Quick Docs, Quick Sheets and Quick Slides. AI-powered productivity applications designed to help people and AI agents work together.</p>
-        <a href="#" class="btn btn--primary">Watch Video</a>
-      </article>
-
-      <article class="card">
-        <a href="#" class="card__media" aria-label="Play video">
-          <img src="images/robot.jpg" alt="">
-          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-          <span class="duration">1:52 min</span>
-        </a>
-        <h2 class="card__title">Samsung and LG Prepare to Showcase Humanoid Robots</h2>
-        <p class="card__text">Samsung and LG are preparing humanoid robot demonstrations for CES 2027, highlighting growing interest in robots that can perform tasks in real-world environments.</p>
-        <a href="#" class="btn btn--primary">Watch Video</a>
-      </article>
-
-    </section>
-  </main>
-
-  <!-- Call to action -->
-  <section class="cta">
-    <div class="container">
-      <svg class="cta__logo" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" aria-hidden="true">
-        <path d="M32 6c-9 0-14 5-14 11 0 7 6 9 14 9"/>
-        <path d="M58 32c0-9-5-14-11-14-7 0-9 6-9 14"/>
-        <path d="M32 58c9 0 14-5 14-11 0-7-6-9-14-9"/>
-        <path d="M6 32c0 9 5 14 11 14 7 0 9-6 9-14"/>
-      </svg>
-      <span class="badge">Learn, Connect, and Innovate</span>
-      <h2 class="cta__title">Be Part of the Future Tech Revolution</h2>
-      <p class="cta__text">Immerse yourself in the world of future technology. Explore our comprehensive resources, connect with fellow tech enthusiasts, and drive innovation in the industry. Join a dynamic community of forward-thinkers.</p>
-    </div>
-  </section>
-
       </section>
       <section class="article-grid">
         <div>
@@ -289,8 +213,109 @@
         </div>
         </div>        
       </section>
+        <section id="videos" class="featured-banner">
+        <div class="container banner-content">
+          <div>
+            <span class="badge">Featured Videos</span>
+            <h2>Visual Insights for the Modern Viewer</h2>
+          </div>
+          <a href="#" class="btn btn-primary">View All ↗</a>
+        </div>
+      </section>
+
+      <!-- 2-Column Video Grid -->
+      <section class="video-section">
+        <div class="container video-grid">
+          <article class="video-card">
+            <div class="thumbnail-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80"
+                alt="People working around laptops"
+              />
+              <button type="button" class="play-btn" aria-label="Play video">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                </svg>
+              </button>
+            </div>
+            <h3>Meta Introduces a New AI-Powered Wearable Gadget</h3>
+            <p>
+              Meta’s Muse Orion, reported at CES, is designed around AI-agent
+              interactions. This product points towards a future where people may
+              use dedicated AI devices alongside or instead of some smartphone
+              functions.
+            </p>
+            <a href="#" class="btn btn-primary">Watch Video</a>
+          </article>
+
+          <article class="video-card">
+            <div class="thumbnail-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80"
+                alt="Laptop with code on desk"
+              />
+              <button type="button" class="play-btn" aria-label="Play video">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                </svg>
+              </button>
+              <span class="duration">2:30 min</span>
+            </div>
+            <h3>Quantum Computing Research</h3>
+            <p>
+              New developments in quantum computing include research into entangled
+              photon generation and the integration of quantum computers with
+              advanced AI computing infra...
+            </p>
+            <a href="#" class="btn btn-primary">Watch Video</a>
+          </article>
+
+          <article class="video-card">
+            <div class="thumbnail-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+                alt="AI processor on circuit board"
+              />
+              <button type="button" class="play-btn" aria-label="Play video">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                </svg>
+              </button>
+            </div>
+            <h3>Amazon Develops New AI-Powered Office Applications</h3>
+            <p>
+              Amazon Web Services is developing Quick Docs, Quick Sheets and Quick
+              Slides, AI-powered productivity applications designed to help people
+              and AI agents work together.
+            </p>
+            <a href="#" class="btn btn-primary">Watch Video</a>
+          </article>
+
+          <article class="video-card">
+            <div class="thumbnail-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80"
+                alt="Humanoid robot"
+              />
+              <button type="button" class="play-btn" aria-label="Play video">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                </svg>
+              </button>
+              <span class="duration">2:30 min</span>
+            </div>
+            <h3>Samsung and LG Prepare to Showcase Humanoid Robots</h3>
+            <p>
+              Samsung and LG are preparing humanoid robot demonstrations for CES
+              2027, highlighting growing interest in robots that can perform tasks
+              in real-world environments.
+            </p>
+            <a href="#" class="btn btn-primary">Watch Video</a>
+          </article>
+        </div>
+      </section>
     </main>
-        <footer id="footer-cta" class="site-footer">
+    <footer id="footer-cta" class="site-footer">
       <div class="footer-cta">
         <div class="container">
           <div class="brand-logo" aria-hidden="true">
@@ -324,6 +349,5 @@
         </div>
       </div>
     </footer>
-
   </body>
 </html>

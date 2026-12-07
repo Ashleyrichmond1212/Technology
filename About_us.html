@@ -3,9 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>About Us | FutureTech</title>
+    <meta name="description" content="Get to know FutureTech and the team behind its technology news and articles.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Kumbh+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/css2.css">
+    <link rel="stylesheet" href="./styles/about.css">
+    <script src="./navigation.js" defer></script>
 </head>
 <body>
-    <h1>This is About US</h1>
+    <header class="site-header">
+        <div class="container nav-bar" data-page-nav>
+            <a class="brand" href="./index.html">
+                <img src="./images/logo.png" alt="" width="28" height="28">
+                FutureTech
+            </a>
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="./index.html">Home</a>
+                <a href="./news.html">News</a>
+                <a href="./About_us.html">About Us</a>
+                <a href="./articles.html">Articles</a>
+            </nav>
+            <a href="./contact-us.html" class="btn btn-primary btn-sm">Contact Us</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="headlines-intro about-intro" aria-labelledby="about-title">
+            <div class="container headlines-header">
+                <h1 id="about-title">About FutureTech</h1>
+                <p>FutureTech covers the ideas and developments shaping technology, from cybersecurity news to the role of artificial intelligence in healthcare.</p>
+            </div>
+        </section>
+
+        <section class="about-mission" aria-labelledby="mission-title">
+            <div class="container about-mission-content">
+                <img src="./images/cyber.png" alt="">
+                <div>
+                    <h2 id="mission-title">Making technology easier to follow</h2>
+                    <p>Our goal is to help readers understand what’s changing in technology and why it matters. We bring together news on current developments and longer articles that explain how emerging technologies are used.</p>
+                    <div class="about-actions">
+                        <a class="btn btn-primary" href="./news.html">Browse the News</a>
+                        <a class="btn about-secondary" href="./articles.html">Read Articles</a>
+                        <a class="btn about-secondary" href="#team">Meet the Team</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-team" id="team" aria-labelledby="team-title">
+            <div class="container">
+                <h2 id="team-title">Meet the Team</h2>
+                <p>The six members of Group 2 behind FutureTech.</p>
+                <ul class="about-team-grid">
+                    <li class="about-team-card">
+                        <div class="about-avatar" aria-hidden="true">HGM</div>
+                        <h3>Hudu Goodness Mary</h3>
+                        <p>Group Lead</p>
+                    </li>
+                    <li class="about-team-card">
+                        <div class="about-avatar" aria-hidden="true">ISG</div>
+                        <h3>Idris Sadiya Gwaisam</h3>
+                        <p>Team Member</p>
+                    </li>
+                    <li class="about-team-card">
+                        <div class="about-avatar" aria-hidden="true">FAB</div>
+                        <h3>Fatima Adeola Bukoye</h3>
+                        <p>Team Member</p>
+                    </li>
+                    <li class="about-team-card">
+                        <div class="about-avatar" aria-hidden="true">HA</div>
+                        <h3>Hassana Abdullahi</h3>
+                        <p>Team Member</p>
+                    </li>
+                    <li class="about-team-card">
+                        <div class="about-avatar" aria-hidden="true">BOA</div>
+                        <h3>Barakat Opeyemi Abdulhakeem</h3>
+                        <p>Team Member</p>
+                    </li>
+                    <li class="about-team-card">
+                        <div class="about-avatar" aria-hidden="true">HM</div>
+                        <h3>Hassan Magaji</h3>
+                        <p>Team Member</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-bottom">
+        <div class="container footer-bottom-content">
+            <a class="brand" href="./index.html">
+                <img src="./images/logo.png" alt="" width="24" height="24">
+                FutureTech
+            </a>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="./index.html">Home</a>
+                <a href="./news.html">News</a>
+                <a href="./articles.html">Articles</a>
+            </nav>
+        </div>
+    </footer>
 </body>
 </html>
