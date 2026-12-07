@@ -4,7 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FutureTech — News &amp; Visual Insights</title>
-    <link rel="stylesheet" href="css2.css" />
+    <link rel="stylesheet" href="./styles/css2.css" />
+    <link rel="stylesheet" href="./styles/news.css" />
+    <script src="./navigation.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -16,8 +18,8 @@
 
     <!-- Top Navigation Bar -->
     <header class="site-header">
-      <div class="container nav-bar">
-        <a href="#" class="brand">
+      <div class="container nav-bar" data-page-nav>
+        <a href="./index.html" class="brand">
           <svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
             <path d="M24 8H16C11.5817 8 8 11.5817 8 16V24C8 28.4183 11.5817 32 16 32H28V24H16V16H24V8Z" fill="var(--blue-500)"/>
             <path d="M40 8H48C52.4183 8 56 11.5817 56 16V24C56 28.4183 52.4183 32 48 32H36V24H48V16H40V8Z" fill="var(--blue-500)"/>
@@ -28,26 +30,27 @@
         </a>
 
         <nav class="nav-links" aria-label="Primary Navigation">
-          <a href="#">Home</a>
-          <a href="#headlines" class="active">News</a>
-          <a href="#videos">Podcasts</a>
-          <a href="#footer-cta">Resources</a>
+          <a href="./index.html">Home</a>
+          <a href="./news.html">News</a>
+          <a href="./About_us.html">About Us</a>
+          <a href="./articles.html">Articles</a>
         </nav>
 
-        <a href="#footer-cta" class="btn btn-primary btn-sm">Contact Us</a>
+        <a href="./contact-us.html" class="btn btn-primary btn-sm">Contact Us</a>
       </div>
     </header>
 
     <main>
       <!-- Headlines Intro -->
-      <section id="headlines" class="headlines-intro">
-        <div class="container headlines-header">
-          <h1>Today's Headlines: Stay Informed</h1>
-          <p>
-            Explore the latest news from around the world. We bring you
-            up-to-the-minute updates on the most significant events, trends, and
-            stories. Discover the world through our news coverage.
-          </p>
+      <section id="headlines" class="headlines-intro news-intro">
+        <div class="container">
+          <h1>Technology News</h1>
+          <p>Follow developments across cybersecurity, AI, software, and devices.</p>
+          <nav class="news-section-links" aria-label="On this page">
+            <a class="btn btn-primary" href="#latest-stories">Latest Stories</a>
+            <a class="btn" href="#videos">Visual Insights</a>
+            <a class="btn" href="#footer-cta">Resources</a>
+          </nav>
         </div>
       </section>
 
@@ -56,7 +59,7 @@
         <div class="container featured-article">
           <div class="featured-media">
             <img
-              src="img src="./images/cyber.png" alt="computer" 
+              src="./images/cyber.png"
               alt="Cybersecurity hardware and glowing ring"
             />
           </div>
@@ -124,7 +127,7 @@
 
       <!-- 3-Column Secondary News Grid -->
       <section class="news-cards-section">
-        <div class="container news-three-grid">
+        <div id="latest-stories" class="container news-three-grid">
           <article class="news-card">
             <img
               src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=80"

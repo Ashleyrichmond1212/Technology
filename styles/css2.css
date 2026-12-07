@@ -87,6 +87,11 @@ body {
   background-color: var(--blue-600);
 }
 
+.btn-primary[aria-current="page"] {
+  background-color: var(--blue-800);
+  box-shadow: 0 0 0 2px var(--blue-200);
+}
+
 /* =========================================
    Top Navigation
    ========================================= */
@@ -523,8 +528,20 @@ body {
 }
 
 @media (max-width: 768px) {
-  .nav-links {
-    display: none;
+  .nav-bar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-bar .nav-links {
+    flex: 0 0 100%;
+    order: 1;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .nav-bar .nav-links a {
+    padding-inline: 8px;
   }
 
   .headlines-header h1,
