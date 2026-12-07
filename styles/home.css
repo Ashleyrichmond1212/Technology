@@ -124,6 +124,19 @@ span {
   border: none;
   border-radius: 8px;
 }
+a.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: max-content;
+  padding-inline: clamp(10px, 2vw, 26px);
+  text-decoration: none;
+}
+
+.article-grid .reaction {
+  flex-wrap: wrap;
+  gap: 10px;
+}
 .article-grid{
     margin: 40px 60px;
     display: grid;

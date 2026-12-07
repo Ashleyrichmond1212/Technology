@@ -10,6 +10,7 @@
        <link rel="stylesheet" href="./styles/home.css">
 
        <script src="./navigation.js" defer></script>
+    <link rel="stylesheet" href="./styles/article-detail.css">
 </head>
 <body>
      <header>
@@ -119,12 +120,12 @@
         </section>
         <div class="female">
         <h2>Similar News</h2>
-        <button class="primary-btn">View All News</button>
+        <a class="primary-btn" href="./news.html">View All News</a>
         </div>
       <section class="article-grid">
         <div>
             <img src="./images/Image1.png" alt="image">
-            <h4>Google Releases Android 18 Beta 1 for Pixel Phones</h4>
+            <h4>Android Beta on Pixel Phones</h4>
             <span>SOFTWARE</span>
                     <div class="reaction">
           <div class="react-sect">
@@ -154,15 +155,15 @@
             <h6>204</h6>
           </div>
           </div>
-        <button class="primary-btn">
+        <a class="primary-btn" href="./articles2.html">
             Read More
-        </button>
+        </a>
         </div>
         </div>
         <div>
             <img src="./images/Image2.png" alt="image">
-            <h4>Google Releases Android 18 Beta 1 for Pixel Phones</h4>
-            <span>SOFTWARE</span>
+            <h4>Amazon's Cloud Infrastructure for AI</h4>
+            <span>CLOUD COMPUTING</span>
                     <div class="reaction">
           <div class="react-sect">
             <div class="react">
@@ -191,15 +192,15 @@
             <h6>204</h6>
           </div>
           </div>
-        <button class="primary-btn">
+        <a class="primary-btn" href="./articles3.html">
             Read More
-        </button>
+        </a>
         </div>
         </div>
         <div>
             <img src="./images/Image3.png" alt="image">
-            <h4>Google Releases Android 18 Beta 1 for Pixel Phones</h4>
-            <span>SOFTWARE</span>
+            <h4>Inside Samsung's One UI Beta Program</h4>
+            <span>MOBILE</span>
                     <div class="reaction">
           <div class="react-sect">
             <div class="react">
@@ -228,24 +229,34 @@
             <h6>204</h6>
           </div>
           </div>
-        <button class="primary-btn">
+        <a class="primary-btn" href="./articles4.html">
             Read More
-        </button>
+        </a>
         </div>
         </div>        
       </section>
            
-      </main>
+        <section class="container article-links" id="article-library" aria-labelledby="library-title">
+        <h2 id="library-title">Article library</h2>
+        <ul>
+          <li><a href="./articles1.html">Cyberattacks and Technology Supply Chains</a></li>
+          <li><a href="./articles2.html">Android Beta on Pixel Phones</a></li>
+          <li><a href="./articles3.html">Amazon's Cloud Infrastructure for AI</a></li>
+          <li><a href="./articles4.html">Inside Samsung's One UI Beta Program</a></li>
+          <li><a href="./articles5.html">Meta's AI Glasses</a></li>
+          <li><a href="./articles6.html">How Quantum Computing Works</a></li>
+          <li><a href="./articles7.html">Amazon's AI Tools for Office Work</a></li>
+          <li><a href="./articles8.html">How Humanoid Robots Are Tested</a></li>
+          <li><a href="./articles9.html">The Rise of Artificial Intelligence in Healthcare</a></li>
+          <li><a href="./articles10.html">What Makes a Tech Product Easier to Repair?</a></li>
+        </ul>
+      </section>
+    </main>
     <footer id="footer-cta" class="site-footer">
       <div class="footer-cta">
         <div class="container">
           <div class="brand-logo" aria-hidden="true">
-            <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
-              <path d="M24 8H16C11.5817 8 8 11.5817 8 16V24C8 28.4183 11.5817 32 16 32H28V24H16V16H24V8Z" fill="var(--blue-500)"/>
-              <path d="M40 8H48C52.4183 8 56 11.5817 56 16V24C56 28.4183 52.4183 32 48 32H36V24H48V16H40V8Z" fill="var(--blue-500)"/>
-              <path d="M24 56H16C11.5817 56 8 52.4183 8 48V40C8 35.5817 11.5817 32 16 32H28V40H16V48H24V56Z" fill="var(--blue-500)"/>
-              <path d="M40 56H48C52.4183 56 56 52.4183 56 48V40C56 35.5817 52.4183 32 48 32H36V40H48V48H40V56Z" fill="var(--blue-500)"/>
-            </svg>
+           <img src="./images/logo.png" alt="logo" />
           </div>
  
           <span class="badge">Learn, Connect, and Innovate</span>

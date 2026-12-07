@@ -1,0 +1,58 @@
+.article-detail {
+  max-width: 840px;
+  padding-block: clamp(28px, 6vw, 64px);
+}
+
+.article-detail h1 {
+  margin: 12px 0 16px;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.12;
+}
+
+.article-detail h2 {
+  margin: 24px 0 8px;
+  font-size: 1.3rem;
+}
+
+.article-detail p {
+  max-width: 72ch;
+  color: var(--text-muted);
+}
+
+.article-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 24px;
+}
+
+.article-video {
+  margin-top: 32px;
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--blue-50);
+}
+
+.article-video h2 {
+  margin-top: 0;
+}
+
+.article-video .btn {
+  margin-top: 12px;
+}
+
+.article-links {
+  margin-top: 32px;
+  border-top: 1px solid var(--border-light);
+}
+
+.article-links ul {
+  padding-left: 20px;
+}
+
+.article-links a,
+.article-back {
+  color: var(--blue-700);
+}
