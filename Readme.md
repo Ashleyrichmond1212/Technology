@@ -1,13 +1,13 @@
-Project name: Future Tech
-Group number: Group 2
-Assigned industry or news category:Technology
-Brief project description:
-Group leader's full name: Hudu Goodness Mary
-Full names of all group members
-a. Hudu Goodness Mary
-b. Idris Sadiya Gwaisam
-c. Fatima Adeola Bukoye
-d. Hassana Abdullahi
+Project name: Future Tech <br>
+Group number: Group 2 <br>
+Assigned industry or news category:Technology <br>
+Brief project description: <br>
+Group leader's full name: Hudu Goodness Mary<br>
+Full names of all group members <br>
+a. Hudu Goodness Mary<br>
+b. Idris Sadiya Gwaisam <br>
+c. Fatima Adeola Bukoye <br>
+d. Hassana Abdullahi<br>
 e. Barakat Opeyemi Abdulhakeem
 f. Hassan Magaji
 Individual responsibilities and contributions.
